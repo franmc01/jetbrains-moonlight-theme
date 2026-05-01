@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.github.franciscode'
-version = '1.12'
+version = '1.13'
 
 repositories {
     mavenCentral()
@@ -16,24 +16,22 @@ dependencies {
 }
 
 intellij {
-    version = '2025.1'
+    version = '2026.1.1'
     pluginName = 'moonlight-theme'
 }
 
 patchPluginXml {
     sinceBuild = '241'
-    untilBuild = '252.*'
+    untilBuild = '261.*'
     changeNotes = """
-<h1>🌙 Moonlight JetBrains Theme – Version 1.12</h1>
+<h1>🌙 Moonlight JetBrains Theme – Version 1.13</h1>
 
-<p><strong>📅 Release Date:</strong> August 4, 2025</p>
+<p><strong>📅 Release Date:</strong> May 1, 2026</p>
 
 <h2>🛠️ Improvements & Fixes</h2>
 <ul>
-  <li>🎨 Fine-tuned color palette for better balance and harmony across the IDE.</li>
-  <li>📂 Improved spacing in the project tree for enhanced readability.</li>
-  <li>🪟 Polished panel backgrounds and UI contrast issues.</li>
-  <li>🖌️ Adjusted to better reflect the original Moonlight VS Code aesthetic.</li>
+  <li>✅ Compatibility with IntelliJ IDEA 2025.3 and 2026.1.x.</li>
+  <li>🧩 No theme color or layout changes — same Moonlight you love.</li>
 </ul>
 
 <h2>🚀 Try My New Theme!</h2>
@@ -52,7 +50,7 @@ patchPluginXml {
   <li>📁 Readable project view spacing</li>
   <li>🎯 Polished editor, tabs, and panels</li>
 </ul>
-<p>✅ Now fully compatible with IntelliJ IDEA 2025.1+</p>
+<p>✅ Now fully compatible with IntelliJ IDEA 2026.1.1+</p>
 """
 }
 
