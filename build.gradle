@@ -30,8 +30,10 @@ patchPluginXml {
 
 <h2>🛠️ Improvements & Fixes</h2>
 <ul>
-  <li>✅ Compatibility with IntelliJ IDEA 2025.3 and 2026.1.x.</li>
-  <li>🧩 No theme color or layout changes — same Moonlight you love.</li>
+  <li>🎨 Fine-tuned color palette for better balance and harmony across the IDE.</li>
+  <li>📂 Improved spacing in the project tree for enhanced readability.</li>
+  <li>🪟 Polished panel backgrounds and UI contrast issues.</li>
+  <li>🖌️ Adjusted to better reflect the original Moonlight VS Code aesthetic.</li>
 </ul>
 
 <h2>🚀 Try My New Theme!</h2>
