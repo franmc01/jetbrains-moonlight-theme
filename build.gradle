@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.github.franciscode'
-version = '1.12'
+version = '1.13'
 
 repositories {
     mavenCentral()
@@ -16,17 +16,17 @@ dependencies {
 }
 
 intellij {
-    version = '2025.1'
+    version = '2026.1.1'
     pluginName = 'moonlight-theme'
 }
 
 patchPluginXml {
     sinceBuild = '241'
-    untilBuild = '252.*'
+    untilBuild = '261.*'
     changeNotes = """
-<h1>🌙 Moonlight JetBrains Theme – Version 1.12</h1>
+<h1>🌙 Moonlight JetBrains Theme – Version 1.13</h1>
 
-<p><strong>📅 Release Date:</strong> August 4, 2025</p>
+<p><strong>📅 Release Date:</strong> May 1, 2026</p>
 
 <h2>🛠️ Improvements & Fixes</h2>
 <ul>
@@ -52,7 +52,7 @@ patchPluginXml {
   <li>📁 Readable project view spacing</li>
   <li>🎯 Polished editor, tabs, and panels</li>
 </ul>
-<p>✅ Now fully compatible with IntelliJ IDEA 2025.1+</p>
+<p>✅ Now fully compatible with IntelliJ IDEA 2026.1.1+</p>
 """
 }
 
