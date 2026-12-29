@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.16
+
+- Git blame annotations are easier to read.
+- Generic type parameters use the type color in TypeScript, Objective-C and C#.
+- The memory indicator matches the theme palette.
+
 ## 1.15
 
 - New plugin icon.

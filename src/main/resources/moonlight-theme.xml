@@ -19,7 +19,7 @@
     <option name="ADDED_LINES_COLOR" value="7b9066"/>
     <option name="MODIFIED_LINES_COLOR" value="5470a5"/>
     <option name="DELETED_LINES_COLOR" value="a75562"/>
-    <option name="ANNOTATIONS_COLOR" value="828bb8"/>
+    <option name="ANNOTATIONS_COLOR" value="a9b8e8"/>
     <option name="DOCUMENTATION_COLOR" value="1e2030"/>
     <option name="INFORMATION_HINT" value="1e2030"/>
     <option name="QUESTION_HINT" value="1e2030"/>
@@ -2442,7 +2442,7 @@
     <option name="OC.DIRECTIVE" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="OC.DOT" baseAttributes="DEFAULT_DOT"/>
     <option name="OC.EXTERN_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
-    <option name="OC.GENERIC_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="OC.GENERIC_PARAMETER" baseAttributes="TYPE_PARAMETER_NAME_ATTRIBUTES"/>
     <option name="OC.GLOBAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
     <option name="OC.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="OC.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
@@ -2849,7 +2849,7 @@
     </option>
     <option name="ReSharper.STATIC_CLASS_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="ReSharper.STRUCT_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
-    <option name="ReSharper.TYPE_PARAMETER_IDENTIFIER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="ReSharper.TYPE_PARAMETER_IDENTIFIER" baseAttributes="TYPE_PARAMETER_NAME_ATTRIBUTES"/>
     <option name="SASS_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="SASS_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="SASS_CONSTANT">
@@ -2994,7 +2994,7 @@
     </option>
     <option name="TS.MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="TS.TYPE_GUARD" baseAttributes="DEFAULT_CLASS_NAME"/>
-    <option name="TS.TYPE_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="TS.TYPE_PARAMETER" baseAttributes="TYPE_PARAMETER_NAME_ATTRIBUTES"/>
     <option name="TWIG_BACKGROUND">
       <value>
         <option name="EFFECT_TYPE" value="5"/>

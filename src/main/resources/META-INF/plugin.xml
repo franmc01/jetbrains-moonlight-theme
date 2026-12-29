@@ -1,27 +1,32 @@
 <idea-plugin>
     <id>org.franciscode.moonlight-jetbrains-theme</id>
     <name>Moonlight Dark Theme</name>
-    <version>1.15</version>
+    <version>1.16</version>
     <vendor email="francmarinc@gmail.com" url="https://github.com/franmc01">franmc01 - Francisco Marín</vendor>
     <idea-version since-build="253"/>
     <depends>com.intellij.modules.platform</depends>
 
     <description><![CDATA[
-        <p>A dark theme for JetBrains IDEs with a deep blue background and soft, saturated accents.</p>
+        <p>The palette of <a href="https://github.com/atomiks/moonlight-vscode-theme">Moonlight</a> by atomiks, adapted to JetBrains IDEs: a deep blue editor with purple keywords, blue functions and green strings.</p>
+        <h3>What is themed</h3>
         <ul>
-            <li>Purple keywords, blue functions, green strings</li>
-            <li>Interface and editor share one palette</li>
-            <li>Terminal, diff, search and version control colors included</li>
+            <li>The whole Islands interface, not only the editor</li>
+            <li>Syntax colors for Java, Kotlin, JavaScript, TypeScript, Python, Go, PHP, Ruby, CSS, Markdown and more</li>
+            <li>Terminal, console, diff, search results and version control</li>
         </ul>
-        <p>Based on <a href="https://github.com/atomiks/moonlight-vscode-theme">Moonlight</a> for VS Code by atomiks.</p>
-        <p>Also try <a href="https://plugins.jetbrains.com/plugin/28084">Vitesse Dark</a>.</p>
-        <p><a href="https://github.com/franmc01/jetbrains-moonlight-theme">Source code and issues</a></p>
+        <h3>Requirements</h3>
+        <p>Any JetBrains IDE, version 2025.3 or newer.</p>
+        <h3>Feedback</h3>
+        <p>Report a wrong color or a missing language on <a href="https://github.com/franmc01/jetbrains-moonlight-theme/issues">GitHub</a>. A screenshot and the IDE version help a lot.</p>
+        <p>Also by the same author: <a href="https://plugins.jetbrains.com/plugin/28084">Vitesse Dark Theme</a>.</p>
     ]]></description>
 
     <change-notes><![CDATA[
-        <h3>1.15</h3>
+        <h3>1.16</h3>
         <ul>
-            <li>New plugin icon</li>
+            <li>Git blame annotations are easier to read</li>
+            <li>Generic type parameters use the type color in TypeScript, Objective-C and C#</li>
+            <li>The memory indicator matches the theme palette</li>
         </ul>
     ]]></change-notes>
 
