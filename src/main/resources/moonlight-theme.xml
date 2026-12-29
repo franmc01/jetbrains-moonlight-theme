@@ -56,15 +56,30 @@
     <option name="ANGLE_BRACKETS_RAINBOW_COLOR4" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="ANNOTATION_ATTRIBUTE_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ANNOTATION_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="APACHE_CONFIG.ARG_LEXEM">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+      </value>
+    </option>
     <option name="APACHE_CONFIG.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="APACHE_CONFIG.IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="Abstract class name" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="Annotation" baseAttributes="DEFAULT_METADATA"/>
     <option name="Anonymous class name" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="BAD_CHARACTER">
       <value>
         <option name="EFFECT_COLOR" value="ff757f"/>
         <option name="EFFECT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="BASH.BACKQUOTE">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
       </value>
     </option>
     <option name="BASH.EXTERNAL_COMMAND" baseAttributes="DEFAULT_COMMA"/>
@@ -243,6 +258,11 @@
         <option name="FOREGROUND" value="ff757f"/>
       </value>
     </option>
+    <option name="CONDITIONALLY_NOT_COMPILED">
+      <value>
+        <option name="FOREGROUND" value="7a88cf"/>
+      </value>
+    </option>
     <option name="CONSOLE_BLACK_BRIGHT_OUTPUT">
       <value>
         <option name="FOREGROUND" value="828ab8"/>
@@ -313,6 +333,11 @@
         <option name="FOREGROUND" value="c8d3f5"/>
       </value>
     </option>
+    <option name="CONSOLE_OUTPUT">
+      <value>
+        <option name="BACKGROUND" value="1e2030"/>
+      </value>
+    </option>
     <option name="CONSOLE_RED_BRIGHT_OUTPUT">
       <value>
         <option name="FOREGROUND" value="ff9199"/>
@@ -361,6 +386,16 @@
     </option>
     <option name="CSS.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="CSS.FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="CSS.HASH">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="CSS.IDENT">
+      <value>
+        <option name="FOREGROUND" value="b4f9f8"/>
+      </value>
+    </option>
     <option name="CSS.IMPORTANT">
       <value>
         <option name="FOREGROUND" value="ff757f"/>
@@ -372,6 +407,11 @@
     <option name="CSS.PARENTHESES" baseAttributes="DEFAULT_PARENTHS"/>
     <option name="CSS.PROPERTY_NAME" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
     <option name="CSS.PROPERTY_VALUE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="CSS.PSEUDO">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
     <option name="CSS.STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="CSS.TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="CSS.URL">
@@ -404,6 +444,27 @@
     <option name="Clojure Numbers" baseAttributes="DEFAULT_NUMBER"/>
     <option name="Clojure Strings" baseAttributes="DEFAULT_STRING"/>
     <option name="Closure braces" baseAttributes="DEFAULT_BRACES"/>
+    <option name="CodeWithMe.USER_1_MARKER">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="BACKGROUND" value="64554a"/>
+      </value>
+    </option>
+    <option name="CodeWithMe.USER_1_SELECTION">
+      <value>
+        <option name="BACKGROUND" value="64554a"/>
+      </value>
+    </option>
+    <option name="DEBUGGER_INLINED_VALUES">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="DEBUGGER_INLINED_VALUES_MODIFIED">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
     <option name="DEFAULT_ATTRIBUTE">
       <value>
         <option name="FOREGROUND" value="c4a2ff"/>
@@ -489,6 +550,12 @@
     <option name="DEFAULT_GLOBAL_VARIABLE">
       <value>
         <option name="FOREGROUND" value="c8d3f5"/>
+      </value>
+    </option>
+    <option name="DEFAULT_HIGHLIGHTED_REFERENCE">
+      <value>
+        <option name="BACKGROUND" value="222436"/>
+        <option name="ERROR_STRIPE_COLOR" value="828bb8"/>
       </value>
     </option>
     <option name="DEFAULT_IDENTIFIER">
@@ -655,6 +722,16 @@
     <option name="EL.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="EL.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
     <option name="EL.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="ELIXIR_BIT">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+      </value>
+    </option>
+    <option name="ENUM_CONST">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+      </value>
+    </option>
     <option name="ERRORS_ATTRIBUTES">
       <value>
         <option name="ERROR_STRIPE_COLOR" value="ff757f"/>
@@ -739,11 +816,22 @@
     <option name="Groovy reassigned parameter" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="HAML_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="HAML_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="HAML_ID">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
     <option name="HAML_PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
     <option name="HAML_STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="HAML_STRING_INTERPOLATED" baseAttributes="DEFAULT_STRING"/>
     <option name="HAML_TAG" baseAttributes="DEFAULT_TAG"/>
     <option name="HAML_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="HAML_XHTML">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="HTML_ATTRIBUTE_NAME">
       <value>
         <option name="FOREGROUND" value="c4a2ff"/>
@@ -775,6 +863,11 @@
         <option name="FOREGROUND" value="ff757f"/>
       </value>
     </option>
+    <option name="HTTP_REQUEST_MESSAGE_BODY">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
     <option name="HTTP_REQUEST_PARAMETER_NAME" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="HTTP_REQUEST_PARAMETER_VALUE" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="HYPERLINK_ATTRIBUTES">
@@ -792,6 +885,39 @@
     </option>
     <option name="IGNORE.BRACKET" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="IGNORE.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="IGNORE.HEADER">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="IGNORE.NEGATION">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="IGNORE.SECTION">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="IGNORE.SLASH">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="IGNORE.SYNTAX">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="IGNORE.VALUE">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+      </value>
+    </option>
     <option name="IMPLICIT_ANONYMOUS_CLASS_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="INACTIVE_HYPERLINK_ATTRIBUTES">
       <value>
@@ -879,6 +1005,17 @@
     <option name="JS.BRACES" baseAttributes="DEFAULT_BRACES"/>
     <option name="JS.BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="JS.CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="JS.CONSOLE">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="JS.DEBUGGER_STMT">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
     <option name="JS.DECORATOR">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -946,7 +1083,17 @@
     <option name="JSP_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="JSP_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="JSP_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JSP_DIRECTIVE_BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="JSP_DIRECTIVE_NAME" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="JUPYTER_SELECTED_CELL">
+      <value>
+        <option name="BACKGROUND" value="3d4e72"/>
+      </value>
+    </option>
     <option name="KOTLIN_ANDROID_EXTENSIONS_PROPERTY_CALL" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
     <option name="KOTLIN_ANNOTATION" baseAttributes="DEFAULT_METADATA"/>
     <option name="KOTLIN_ARROW" baseAttributes="DEFAULT_OPERATION_SIGN"/>
@@ -957,6 +1104,11 @@
     <option name="KOTLIN_DOUBLE_COLON" baseAttributes="DEFAULT_SEMICOLON"/>
     <option name="KOTLIN_DYNAMIC_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="KOTLIN_DYNAMIC_PROPERTY_CALL" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_EXCLEXCL">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
     <option name="KOTLIN_FUNCTION_LITERAL_BRACES_AND_ARROW" baseAttributes="DEFAULT_STRING"/>
     <option name="KOTLIN_LABEL">
       <value>
@@ -975,7 +1127,17 @@
     </option>
     <option name="KOTLIN_PACKAGE_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="KOTLIN_PROPERTY_WITH_BACKING_FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_QUEST">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
     <option name="KOTLIN_RESOLVED_TO_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="KOTLIN_SMART_CAST_VALUE">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
     <option name="KOTLIN_SMART_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
     <option name="KOTLIN_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
     <option name="KOTLIN_TYPE_PARAMETER">
@@ -992,6 +1154,22 @@
         <option name="FOREGROUND" value="c8d3f5"/>
       </value>
     </option>
+    <option name="LINE_FULL_COVERAGE">
+      <value>
+        <option name="BACKGROUND" value="222436"/>
+      </value>
+    </option>
+    <option name="LINE_NONE_COVERAGE">
+      <value>
+        <option name="BACKGROUND" value="453142"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="LINE_PARTIAL_COVERAGE">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
     <option name="LIVE_TEMPLATE_ATTRIBUTES">
       <value>
         <option name="EFFECT_COLOR" value="7cafff"/>
@@ -1006,6 +1184,36 @@
     <option name="LOCALE.MSGSTR_PLURAL_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="LOCALE.STRING_LITERAL" baseAttributes="DEFAULT_STRING"/>
     <option name="LOCAL_VARIABLE_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="LOGCAT_ASSERT_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="LOGCAT_DEBUG_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="LOGCAT_ERROR_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="LOGCAT_INFO_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+      </value>
+    </option>
+    <option name="LOGCAT_VERBOSE_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="LOGCAT_WARNING_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
     <option name="LOG_DEBUG_OUTPUT">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -1036,8 +1244,78 @@
         <option name="FOREGROUND" value="ffc777"/>
       </value>
     </option>
+    <option name="List/map to object conversion">
+      <value>
+        <option name="FOREGROUND" value="fca7ea"/>
+      </value>
+    </option>
     <option name="MACRONAME" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="MACRO_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="MARKDOWN.BULLET_LIST">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.EXPLICIT_LINK">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.HEADER_LEVEL_1">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.HEADER_LEVEL_2">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.HEADER_LEVEL_3">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.HEADER_LEVEL_4">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.HEADER_LEVEL_5">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.IMAGE">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.MAIL_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.REFERENCE_IMAGE">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.REFERENCE_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN.TEXT">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
     <option name="MARKDOWN_AUTO_LINK">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -1051,6 +1329,18 @@
     <option name="MARKDOWN_BLOCK_QUOTE_MARKER">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_BOLD">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_BOLD_MARKER">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="FONT_TYPE" value="1"/>
       </value>
     </option>
     <option name="MARKDOWN_CODE_BLOCK">
@@ -1069,9 +1359,82 @@
       </value>
     </option>
     <option name="MARKDOWN_CODE_SPAN_MARKER" baseAttributes="DEFAULT_STRING"/>
+    <option name="MARKDOWN_EXPLICIT_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_1">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_2">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_3">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_4">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_5">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_LEVEL_6">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HEADER_MARKER">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_HRULE">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+      </value>
+    </option>
     <option name="MARKDOWN_IMAGE">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_INLINE_HTML">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_ITALIC">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_ITALIC_MARKER">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_LINK_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_LINK_DESTINATION">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
       </value>
     </option>
     <option name="MARKDOWN_LINK_LABEL" baseAttributes="DEFAULT_LABEL"/>
@@ -1080,22 +1443,959 @@
         <option name="FOREGROUND" value="7cafff"/>
       </value>
     </option>
+    <option name="MARKDOWN_LINK_TITLE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
     <option name="MARKDOWN_LIST_MARKER">
       <value>
         <option name="FOREGROUND" value="ff966c"/>
       </value>
     </option>
+    <option name="MARKDOWN_NAVIGATOR.ABBREVIATED_TEXT">
+      <value>
+        <option name="EFFECT_COLOR" value="ffc777"/>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ABBREVIATION">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ABBREVIATION_EXPANDED_TEXT">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ABBREVIATION_SHORT_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
     <option name="MARKDOWN_NAVIGATOR.ANCHOR" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKDOWN_NAVIGATOR.ANCHOR_ID" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.ATX_HEADER">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.AUTO_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="EFFECT_COLOR" value="ff966c"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BOLD">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BOLD_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BOLD_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BOLD_TEXT_ITALIC_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.BULLET_LIST">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.CODE">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.CODE_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.DEFINITION_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.DEFINITION_TERM">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.EMOJI_ID">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.EMOJI_MARKER">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.EXPLICIT_LINK">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.FOOTNOTE">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.FOOTNOTE_ID">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.FOOTNOTE_REF">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.HEADER_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ffc777"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.HRULE">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.HTML_BLOCK">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.IMAGE">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.IMAGE_ALT_TEXT">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.IMAGE_LINK_REF">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.IMAGE_LINK_REF_TITLE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.INLINE_HTML">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ITALIC">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ITALIC_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ITALIC_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.JEKYLL_FRONT_MATTER_BLOCK">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.JEKYLL_FRONT_MATTER_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
     <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_MARKER" baseAttributes="DEFAULT_TAG"/>
     <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_PARAMETERS" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="MARKDOWN_NAVIGATOR.LINE_BREAK_SPACES">
+      <value>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.LINK_REF">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="EFFECT_COLOR" value="ff966c"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
     <option name="MARKDOWN_NAVIGATOR.LINK_REF_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKDOWN_NAVIGATOR.LINK_REF_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.LINK_REF_TITLE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.MAIL_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="EFFECT_COLOR" value="ff966c"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.ORDERED_LIST">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTE">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTED_TEXT_ABBREVIATED_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+        <option name="BACKGROUND" value="634b6c"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTED_TEXT_HTML_ENTITY">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="BACKGROUND" value="634b6c"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTED_TEXT_SMARTS">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+        <option name="BACKGROUND" value="634b6c"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTED_TEXT_SPECIAL_TEXT">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+        <option name="BACKGROUND" value="634b6c"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.QUOTED_TEXT_SPECIAL_TEXT_MARKER">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+        <option name="BACKGROUND" value="634b6c"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
     <option name="MARKDOWN_NAVIGATOR.REFERENCE_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKDOWN_NAVIGATOR.REFERENCE_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_IMAGE_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_LINK_REF">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="EFFECT_COLOR" value="ff966c"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_LINK_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_TITLE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SETEXT_HEADER">
+      <value>
+        <option name="FOREGROUND" value="828bb8"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SIM_TOC_TITLE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SPECIAL_TEXT">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_BOLD_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.STRIKETHROUGH_TEXT_ITALIC_TEXT_CODE_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SUBSCRIPT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SUBSCRIPT_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SUPERSCRIPT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="4"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.SUPERSCRIPT_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CAPTION">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_CELL_RODD_CODD_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CEVEN_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_REVEN_CODD_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="BACKGROUND" value="2f334d"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CEVEN_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_STRIKETHROUGH_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_STRIKETHROUGH_TEXT_BOLD_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="3"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_HDR_CELL_RODD_CODD_STRIKETHROUGH_TEXT_ITALIC_TEXT">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TABLE_ROW_EVEN">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TASK_DONE_ITEM_MARKER">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TASK_ITEM_MARKER">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TOC">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TOC_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.TOC_OPTION">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.UNDERLINE">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_COLOR" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.UNDERLINE_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.VERBATIM">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.VERBATIM_LANG">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.VERBATIM_MARKER">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_REF">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
     <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_REF_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_REF_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_SEPARATOR">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_TEXT">
+      <value>
+        <option name="FOREGROUND" value="c3e88d"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_REFERENCE_LINK">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="MARKDOWN_STRIKE_THROUGH">
+      <value>
+        <option name="EFFECT_COLOR" value="828bb8"/>
+        <option name="EFFECT_TYPE" value="3"/>
+      </value>
+    </option>
     <option name="MARKED_FOR_REMOVAL_ATTRIBUTES">
       <value>
         <option name="EFFECT_COLOR" value="828bb8"/>
@@ -1116,6 +2416,16 @@
     <option name="MESSAGE_ARGUMENT" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="METHOD_CALL_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="METHOD_DECLARATION_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="NG.EXPANSION_FORM">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="NG.EXPRESSIONS">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="NOT_TOP_FRAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="NOT_USED_ELEMENT_ATTRIBUTES">
       <value>
@@ -1160,6 +2470,11 @@
     <option name="OC.TEMPLATE_TYPE" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="OC.TYPEDEF" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="PHP_ALIAS_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
     <option name="PHP_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="PHP_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="PHP_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
@@ -1179,10 +2494,20 @@
     <option name="PHP_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
     <option name="PHP_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
     <option name="PHP_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="PHP_SCRIPTING_BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="PHP_STATIC_FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
     <option name="PHP_STATIC_METHOD" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
     <option name="PHP_STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="PHP_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="PHP_VAR">
+      <value>
+        <option name="FOREGROUND" value="c8d3f5"/>
+      </value>
+    </option>
     <option name="PROPERTIES.INVALID_STRING_ESCAPE" baseAttributes="DEFAULT_STRING"/>
     <option name="PROPERTIES.KEY">
       <value>
@@ -1240,7 +2565,19 @@
     <option name="PY.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
     <option name="PY.OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
     <option name="PY.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="PY.PREDEFINED_DEFINITION">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="PY.PREDEFINED_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="PY.PREDEFINED_USAGE">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="PY.SELF_PARAMETER">
       <value>
         <option name="FOREGROUND" value="ff757f"/>
@@ -1253,6 +2590,31 @@
     <option name="QL_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="QL_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="QL_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="RAINBOW_COLOR0">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR1">
+      <value>
+        <option name="FOREGROUND" value="ff98a4"/>
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR2">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR3">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR4">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
     <option name="RDOC_DIRECTIVE" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="RDOC_EMAIL" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="RDOC_HEADINGS" baseAttributes="DEFAULT_LINE_COMMENT"/>
@@ -1304,8 +2666,54 @@
       </value>
     </option>
     <option name="REST.FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="REST.FIXED">
+      <value>
+        <option name="BACKGROUND" value="1e2030"/>
+      </value>
+    </option>
+    <option name="REST.INLINE">
+      <value>
+        <option name="BACKGROUND" value="1e2030"/>
+      </value>
+    </option>
+    <option name="REST.INTERPRETED">
+      <value>
+        <option name="BACKGROUND" value="1e2030"/>
+      </value>
+    </option>
     <option name="REST.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="RHTML_COMMENT_ID" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RHTML_EXPRESSION_END_ID">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="RHTML_EXPRESSION_START_ID">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="RHTML_OMIT_NEW_LINE_ID">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="RHTML_SCRIPTING_BACKGROUND_ID">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+      </value>
+    </option>
+    <option name="RHTML_SCRIPTLET_END_ID">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="RHTML_SCRIPTLET_START_ID">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
     <option name="ROUND_BRACKETS_RAINBOW_COLOR0" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="ROUND_BRACKETS_RAINBOW_COLOR1" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="ROUND_BRACKETS_RAINBOW_COLOR2" baseAttributes="DEFAULT_BRACKETS"/>
@@ -1331,25 +2739,87 @@
     <option name="RUBY_INVALID_ESCAPE_SEQUENCE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="RUBY_IVAR" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
     <option name="RUBY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="RUBY_LINE_CONTINUATION">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+      </value>
+    </option>
     <option name="RUBY_LOCAL_VAR_ID" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
     <option name="RUBY_METHOD_NAME" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="RUBY_NTH_REF">
+      <value>
+        <option name="FOREGROUND" value="c8d3f5"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="RUBY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
     <option name="RUBY_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
     <option name="RUBY_PARAMDEF_CALL" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="RUBY_PARAMETER_ID" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="RUBY_REGEXP" baseAttributes="DEFAULT_STRING"/>
     <option name="RUBY_SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="RUBY_SPECIFIC_CALL">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="RUBY_STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="RUBY_SYMBOL" baseAttributes="DEFAULT_PREDEFINED_SYMBOL"/>
+    <option name="RUBY_WORDS">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+      </value>
+    </option>
     <option name="RUNTIME_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="ReSharper.ASP_NET_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ReSharper.ASP_NET_BLOCK_TAG" baseAttributes="DEFAULT_TAG"/>
     <option name="ReSharper.ASP_NET_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="ReSharper.ASP_NET_DIRECTIVE_NAME" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="ReSharper.ASP_NET_ENTITY_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+      </value>
+    </option>
+    <option name="ReSharper.ASP_NET_MVC_ACTION">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="ReSharper.ASP_NET_MVC_AREA">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="ReSharper.ASP_NET_MVC_CONTROLLER">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="ReSharper.ASP_NET_MVC_VIEW">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="ReSharper.ASP_NET_MVC_VIEW_COMPONENT">
+      <value>
+        <option name="FOREGROUND" value="fca7ea"/>
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
     <option name="ReSharper.ASP_NET_RAZOR_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ReSharper.ASP_NET_RAZOR_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ReSharper.ASP_NET_RAZOR_CODE_BLOCK" baseAttributes="DEFAULT_STRING"/>
     <option name="ReSharper.ASP_NET_RAZOR_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="ReSharper.ASP_NET_RAZOR_ENTITY_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="ffc777"/>
+      </value>
+    </option>
     <option name="ReSharper.ASP_NET_RAZOR_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="ReSharper.ASP_NET_RUN_AT_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ReSharper.BRACE_OUTLINE" baseAttributes="DEFAULT_BRACES"/>
@@ -1363,8 +2833,20 @@
     <option name="ReSharper.EVENT_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="ReSharper.EXTENSION_METHOD_IDENTIFIER" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
     <option name="ReSharper.FORMAT_STRING_ITEM" baseAttributes="DEFAULT_STRING"/>
+    <option name="ReSharper.MATCHED_FORMAT_STRING_ITEM">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+        <option name="EFFECT_COLOR" value="a9b8e8"/>
+      </value>
+    </option>
     <option name="ReSharper.MUTABLE_LOCAL_VARIABLE_IDENTIFIER" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
     <option name="ReSharper.NAMESPACE_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="ReSharper.ReSharper.Cg_PREPROCESSOR_LINE_CONTENT">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="ReSharper.STATIC_CLASS_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="ReSharper.STRUCT_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="ReSharper.TYPE_PARAMETER_IDENTIFIER" baseAttributes="DEFAULT_PARAMETER"/>
@@ -1408,17 +2890,43 @@
     <option name="SLIM_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="SLIM_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="SLIM_DOCTYPE_KWD" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="SLIM_FILTER">
+      <value>
+        <option name="FOREGROUND" value="3ad7c7"/>
+      </value>
+    </option>
+    <option name="SLIM_INTERPOLATION">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="SLIM_PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
     <option name="SLIM_STRING_INTERPOLATED" baseAttributes="DEFAULT_STRING"/>
     <option name="SLIM_TAG" baseAttributes="DEFAULT_TAG"/>
     <option name="SLIM_TAG_ATTR_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
     <option name="SLIM_TAG_START" baseAttributes="DEFAULT_TAG"/>
+    <option name="SMARTY_BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="SMARTY_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="SMARTY_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="SMARTY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="SMARTY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
     <option name="SMARTY_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
     <option name="SMARTY_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="SPEL.BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="SPY-JS.EXCEPTION">
+      <value>
+        <option name="EFFECT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="SPY-JS.FUNCTION_SCOPE" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="SQL_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="SQL_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
@@ -1438,6 +2946,13 @@
     <option name="STATIC_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="STATIC_FINAL_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="STATIC_METHOD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="SUGGESTION">
+      <value>
+        <option name="EFFECT_COLOR" value="7a88cf"/>
+        <option name="ERROR_STRIPE_COLOR" value="7a88cf"/>
+        <option name="EFFECT_TYPE" value="2"/>
+      </value>
+    </option>
     <option name="SWIFT_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="SWIFT_MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="Scala Predefined types" baseAttributes="DEFAULT_CLASS_NAME"/>
@@ -1480,6 +2995,11 @@
     <option name="TS.MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="TS.TYPE_GUARD" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="TS.TYPE_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="TWIG_BACKGROUND">
+      <value>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
     <option name="TWIG_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="TWIG_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="TWIG_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
@@ -1508,6 +3028,11 @@
     <option name="VELOCITY_DIRECTIVE" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="VELOCITY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="VELOCITY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="VELOCITY_SCRIPTING_BACKGROUND">
+      <value>
+        <option name="BACKGROUND" value="1e2030"/>
+      </value>
+    </option>
     <option name="WARNING_ATTRIBUTES">
       <value>
         <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
@@ -1582,5 +3107,18 @@
     <option name="YAML_SCALAR_LIST" baseAttributes="DEFAULT_STRING"/>
     <option name="YAML_SCALAR_STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="YAML_SCALAR_VALUE" baseAttributes="DEFAULT_STRING"/>
+    <option name="YAML_TEXT">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+        <option name="BACKGROUND" value="222436"/>
+        <option name="EFFECT_TYPE" value="5"/>
+      </value>
+    </option>
+    <option name="osmorc.headerName">
+      <value>
+        <option name="FOREGROUND" value="a9b8e8"/>
+        <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
   </attributes>
 </scheme>
