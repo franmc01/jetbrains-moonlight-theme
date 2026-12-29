@@ -15,7 +15,7 @@ A dark theme for JetBrains IDEs with a deep blue background and soft, saturated 
 2. Click **Install**.
 3. Pick the theme in `Settings | Appearance & Behavior | Appearance`.
 
-Version 1.14 requires a 2025.3 or newer IDE. Older IDEs keep receiving the last compatible release from the Marketplace.
+Version 1.15 requires a 2025.3 or newer IDE. Older IDEs keep receiving the last compatible release from the Marketplace.
 
 ## Development
 
