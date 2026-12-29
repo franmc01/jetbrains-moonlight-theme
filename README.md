@@ -34,8 +34,8 @@ This validates the resources and writes the plugin to `dist/`. Install it with `
 ## Releasing
 
 1. Update `<version>` and `<change-notes>` in `plugin.xml`, and `CHANGELOG.md`.
-2. Merge to `main`.
-3. Run the **Publish to JetBrains Marketplace** workflow. It needs a `PUBLISH_TOKEN` secret.
+2. Merge to `main`. The **Publish to JetBrains Marketplace** workflow uploads the new version and tags the release.
+3. The repository needs a `PUBLISH_TOKEN` secret with a JetBrains Marketplace token.
 
 ## License
 
