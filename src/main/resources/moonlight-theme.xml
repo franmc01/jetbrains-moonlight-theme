@@ -1,24 +1,24 @@
 <scheme name="Moonlight Theme" parent_scheme="Darcula" version="142">
   <colors>
     <option name="CARET_COLOR" value="7cafff"/>
-    <option name="CARET_ROW_COLOR" value="2f334d"/>
-    <option name="SELECTION_BACKGROUND" value="404565"/>
+    <option name="CARET_ROW_COLOR" value="2c2e41"/>
+    <option name="SELECTION_BACKGROUND" value="3b4b6e"/>
     <option name="GUTTER_BACKGROUND" value="222436"/>
     <option name="CONSOLE_BACKGROUND_KEY" value="222436"/>
     <option name="READONLY_BACKGROUND" value="222436"/>
-    <option name="LINE_NUMBERS_COLOR" value="636da6"/>
+    <option name="LINE_NUMBERS_COLOR" value="828bb8"/>
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="a9b8e8"/>
-    <option name="INDENT_GUIDE" value="3b4063"/>
-    <option name="SELECTED_INDENT_GUIDE" value="62698d"/>
-    <option name="VISUAL_INDENT_GUIDE" value="2f334d"/>
-    <option name="RIGHT_MARGIN_COLOR" value="2f334d"/>
+    <option name="INDENT_GUIDE" value="383b4f"/>
+    <option name="SELECTED_INDENT_GUIDE" value="5f657d"/>
+    <option name="VISUAL_INDENT_GUIDE" value="383b4f"/>
+    <option name="RIGHT_MARGIN_COLOR" value="383b4f"/>
     <option name="WHITESPACES" value="2f334d"/>
     <option name="TEARLINE_COLOR" value="2f334d"/>
     <option name="SELECTED_TEARLINE_COLOR" value="636da6"/>
     <option name="METHOD_SEPARATORS_COLOR" value="2f334d"/>
-    <option name="ADDED_LINES_COLOR" value="7b9066"/>
-    <option name="MODIFIED_LINES_COLOR" value="5470a5"/>
-    <option name="DELETED_LINES_COLOR" value="a75562"/>
+    <option name="ADDED_LINES_COLOR" value="9fe07a"/>
+    <option name="MODIFIED_LINES_COLOR" value="7cafff"/>
+    <option name="DELETED_LINES_COLOR" value="ff6b80"/>
     <option name="ANNOTATIONS_COLOR" value="a9b8e8"/>
     <option name="DOCUMENTATION_COLOR" value="1e2030"/>
     <option name="INFORMATION_HINT" value="1e2030"/>
@@ -41,11 +41,31 @@
     <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="ffc777"/>
     <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="ff757f"/>
     <option name="FILESTATUS_changelistConflict" value="ff757f"/>
-    <option name="VCS_ANNOTATIONS_COLOR_1" value="454f49"/>
-    <option name="VCS_ANNOTATIONS_COLOR_2" value="364362"/>
-    <option name="VCS_ANNOTATIONS_COLOR_3" value="534844"/>
-    <option name="VCS_ANNOTATIONS_COLOR_4" value="533646"/>
-    <option name="VCS_ANNOTATIONS_COLOR_5" value="533d42"/>
+    <option name="VCS_ANNOTATIONS_COLOR_1" value="405146"/>
+    <option name="VCS_ANNOTATIONS_COLOR_2" value="3d4e72"/>
+    <option name="VCS_ANNOTATIONS_COLOR_3" value="644646"/>
+    <option name="VCS_ANNOTATIONS_COLOR_4" value="723e51"/>
+    <option name="VCS_ANNOTATIONS_COLOR_5" value="52486c"/>
+    <option name="ANNOTATIONS_LAST_COMMIT_COLOR" value="c8d3f5"/>
+    <option name="DIFF_SEPARATORS_BACKGROUND" value="272a40"/>
+    <option name="FOLDED_TEXT_BORDER_COLOR" value="383d5c"/>
+    <option name="IGNORED_ADDED_LINES_BORDER_COLOR" value="506a4f"/>
+    <option name="IGNORED_DELETED_LINES_BORDER_COLOR" value="636da6"/>
+    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="4b6390"/>
+    <option name="INLINE_REFACTORING_SETTINGS_DEFAULT" value="383d5c"/>
+    <option name="INLINE_REFACTORING_SETTINGS_FOCUSED" value="444a73"/>
+    <option name="INLINE_REFACTORING_SETTINGS_HOVERED" value="444a73"/>
+    <option name="PROMOTION_PANE" value="272a40"/>
+    <option name="RECENT_LOCATIONS_SELECTION" value="2f334d"/>
+    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="574b46"/>
+    <option name="ScrollBar.Mac.thumbColor" value="c8d3f530"/>
+    <option name="ScrollBar.Mac.hoverThumbColor" value="c8d3f555"/>
+    <option name="HINT_BORDER" value="383d5c"/>
+    <option name="MATCHED_BRACES_INDENT_GUIDE_COLOR" value="506496"/>
+    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="737aa2"/>
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS" value="ff6b80"/>
+    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="7cafff"/>
+    <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="7cafff"/>
   </colors>
   <attributes>
     <option name="ABSTRACT_CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
@@ -689,25 +709,25 @@
     </option>
     <option name="DIFF_CONFLICT">
       <value>
-        <option name="BACKGROUND" value="533d42"/>
+        <option name="BACKGROUND" value="674747"/>
         <option name="ERROR_STRIPE_COLOR" value="ff966c"/>
       </value>
     </option>
     <option name="DIFF_DELETED">
       <value>
-        <option name="BACKGROUND" value="3e2a3d"/>
+        <option name="BACKGROUND" value="673a4d"/>
         <option name="ERROR_STRIPE_COLOR" value="ff5370"/>
       </value>
     </option>
     <option name="DIFF_INSERTED">
       <value>
-        <option name="BACKGROUND" value="2f343d"/>
+        <option name="BACKGROUND" value="3f4f46"/>
         <option name="ERROR_STRIPE_COLOR" value="c3e88d"/>
       </value>
     </option>
     <option name="DIFF_MODIFIED">
       <value>
-        <option name="BACKGROUND" value="303a56"/>
+        <option name="BACKGROUND" value="3a4a6c"/>
         <option name="ERROR_STRIPE_COLOR" value="7cafff"/>
       </value>
     </option>
@@ -3118,6 +3138,66 @@
       <value>
         <option name="FOREGROUND" value="a9b8e8"/>
         <option name="FONT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="CODE_LENS_BORDER_COLOR">
+      <value>
+        <option name="EFFECT_COLOR" value="383d5c"/>
+      </value>
+    </option>
+    <option name="CONSOLE_RANGE_TO_EXECUTE">
+      <value>
+        <option name="EFFECT_COLOR" value="9fe07a"/>
+        <option name="EFFECT_TYPE" value="0"/>
+      </value>
+    </option>
+    <option name="DEBUGGER_INLINED_VALUES_EXECUTION_LINE">
+      <value>
+        <option name="FOREGROUND" value="c8d3f5"/>
+        <option name="FONT_TYPE" value="2"/>
+      </value>
+    </option>
+    <option name="DOC_CODE_BLOCK">
+      <value>
+        <option name="BACKGROUND" value="272a40"/>
+      </value>
+    </option>
+    <option name="DOC_CODE_INLINE">
+      <value>
+        <option name="BACKGROUND" value="2f334d"/>
+      </value>
+    </option>
+    <option name="DOC_TIPS_SHORTCUT">
+      <value>
+        <option name="FOREGROUND" value="82aaff"/>
+      </value>
+    </option>
+    <option name="INJECTED_LANGUAGE_FRAGMENT">
+      <value>
+        <option name="BACKGROUND" value="292b3e"/>
+      </value>
+    </option>
+    <option name="LIVE_TEMPLATE_INACTIVE_SEGMENT">
+      <value>
+        <option name="EFFECT_COLOR" value="636da6"/>
+        <option name="EFFECT_TYPE" value="0"/>
+      </value>
+    </option>
+    <option name="QUTE_BACKGROUND">
+      <value>
+        <option name="BACKGROUND" value="292b3e"/>
+      </value>
+    </option>
+    <option name="TEXT_STYLE_WARNING">
+      <value>
+        <option name="EFFECT_COLOR" value="ffc777"/>
+        <option name="EFFECT_TYPE" value="2"/>
+        <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
+      </value>
+    </option>
+    <option name="KOTLIN_SMART_CAST_RECEIVER">
+      <value>
+        <option name="BACKGROUND" value="313b3e"/>
       </value>
     </option>
   </attributes>

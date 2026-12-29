@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>org.franciscode.moonlight-jetbrains-theme</id>
     <name>Moonlight Dark Theme</name>
-    <version>1.18</version>
+    <version>1.19</version>
     <vendor email="francmarinc@gmail.com" url="https://github.com/franmc01">franmc01 - Francisco Marín</vendor>
     <idea-version since-build="253"/>
     <depends>com.intellij.modules.platform</depends>
@@ -22,9 +22,9 @@
     ]]></description>
 
     <change-notes><![CDATA[
-        <h3>1.18</h3>
+        <h3>1.19</h3>
         <ul>
-            <li>Tool window headers and the editor tab bar follow the theme colors</li>
+            <li>Stronger contrast for git changes, diff, blame, log, selection and guides</li>
         </ul>
     ]]></change-notes>
 
