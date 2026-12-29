@@ -5,7 +5,7 @@
   "parentTheme": "Islands Dark",
   "editorScheme": "/moonlight-theme.xml",
   "colors": {
-    "gray-10": "#212337",
+    "gray-10": "#1E2030",
     "gray-20": "#272A40",
     "gray-30": "#2F334D",
     "gray-40": "#383D5C",
@@ -42,8 +42,10 @@
     "green-100": "#C3E88D",
     "editor-text": "#C8D3F5",
     "search-match-bg": "#3E68C7",
-    "transparent": "#21233700",
-    "tab-file-color-mask-bg": "#21233780"
+    "transparent": "#1E203000",
+    "tab-file-color-mask-bg": "#22243680",
+    "editor-bg": "#222436",
+    "tool-window-bg": "#1E2030"
   },
   "ui": {
     "Islands": 1,

@@ -1,61 +1,73 @@
 <scheme name="Moonlight Theme" parent_scheme="Darcula" version="142">
   <colors>
-    <option name="CARET_COLOR" value="c8d3f5"/>
+    <option name="CARET_COLOR" value="7cafff"/>
     <option name="CARET_ROW_COLOR" value="2f334d"/>
-    <option name="SELECTION_BACKGROUND" value="3a4066"/>
-    <option name="GUTTER_BACKGROUND" value="212337"/>
-    <option name="CONSOLE_BACKGROUND_KEY" value="212337"/>
-    <option name="READONLY_BACKGROUND" value="212337"/>
+    <option name="SELECTION_BACKGROUND" value="404565"/>
+    <option name="GUTTER_BACKGROUND" value="222436"/>
+    <option name="CONSOLE_BACKGROUND_KEY" value="222436"/>
+    <option name="READONLY_BACKGROUND" value="222436"/>
     <option name="LINE_NUMBERS_COLOR" value="636da6"/>
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="a9b8e8"/>
-    <option name="INDENT_GUIDE" value="2f334d"/>
-    <option name="SELECTED_INDENT_GUIDE" value="636da6"/>
+    <option name="INDENT_GUIDE" value="3b4063"/>
+    <option name="SELECTED_INDENT_GUIDE" value="62698d"/>
     <option name="VISUAL_INDENT_GUIDE" value="2f334d"/>
     <option name="RIGHT_MARGIN_COLOR" value="2f334d"/>
     <option name="WHITESPACES" value="2f334d"/>
     <option name="TEARLINE_COLOR" value="2f334d"/>
     <option name="SELECTED_TEARLINE_COLOR" value="636da6"/>
     <option name="METHOD_SEPARATORS_COLOR" value="2f334d"/>
-    <option name="ADDED_LINES_COLOR" value="7a8f66"/>
-    <option name="MODIFIED_LINES_COLOR" value="5370a5"/>
-    <option name="DELETED_LINES_COLOR" value="a65462"/>
+    <option name="ADDED_LINES_COLOR" value="7b9066"/>
+    <option name="MODIFIED_LINES_COLOR" value="5470a5"/>
+    <option name="DELETED_LINES_COLOR" value="a75562"/>
     <option name="ANNOTATIONS_COLOR" value="828bb8"/>
-    <option name="DOCUMENTATION_COLOR" value="272a40"/>
-    <option name="INFORMATION_HINT" value="272a40"/>
-    <option name="QUESTION_HINT" value="272a40"/>
-    <option name="ERROR_HINT" value="643c4d"/>
-    <option name="LOOKUP_COLOR" value="272a40"/>
-    <option name="NOTIFICATION_BACKGROUND" value="272a40"/>
+    <option name="DOCUMENTATION_COLOR" value="1e2030"/>
+    <option name="INFORMATION_HINT" value="1e2030"/>
+    <option name="QUESTION_HINT" value="1e2030"/>
+    <option name="ERROR_HINT" value="643c4c"/>
+    <option name="LOOKUP_COLOR" value="1e2030"/>
+    <option name="NOTIFICATION_BACKGROUND" value="1e2030"/>
     <option name="DOC_COMMENT_GUIDE" value="2f334d"/>
     <option name="DOC_COMMENT_LINK" value="7cafff"/>
-    <option name="FILESTATUS_ADDED" value="c3e88d"/>
+    <option name="FILESTATUS_ADDED" value="7af8ca"/>
     <option name="FILESTATUS_COPIED" value="c3e88d"/>
     <option name="FILESTATUS_addedOutside" value="c3e88d"/>
     <option name="FILESTATUS_MODIFIED" value="7cafff"/>
     <option name="FILESTATUS_modifiedOutside" value="7cafff"/>
-    <option name="FILESTATUS_DELETED" value="828bb8"/>
-    <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="636da6"/>
-    <option name="FILESTATUS_UNKNOWN" value="ff966c"/>
+    <option name="FILESTATUS_DELETED" value="ff5370"/>
+    <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="777fab"/>
+    <option name="FILESTATUS_UNKNOWN" value="7af8ca"/>
     <option name="FILESTATUS_MERGED" value="fca7ea"/>
     <option name="FILESTATUS_RENAMED" value="78dbff"/>
-    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="ff757f"/>
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="ffc777"/>
     <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="ff757f"/>
     <option name="FILESTATUS_changelistConflict" value="ff757f"/>
-    <option name="VCS_ANNOTATIONS_COLOR_1" value="454e4a"/>
-    <option name="VCS_ANNOTATIONS_COLOR_2" value="354263"/>
-    <option name="VCS_ANNOTATIONS_COLOR_3" value="524745"/>
-    <option name="VCS_ANNOTATIONS_COLOR_4" value="523547"/>
-    <option name="VCS_ANNOTATIONS_COLOR_5" value="523c43"/>
+    <option name="VCS_ANNOTATIONS_COLOR_1" value="454f49"/>
+    <option name="VCS_ANNOTATIONS_COLOR_2" value="364362"/>
+    <option name="VCS_ANNOTATIONS_COLOR_3" value="534844"/>
+    <option name="VCS_ANNOTATIONS_COLOR_4" value="533646"/>
+    <option name="VCS_ANNOTATIONS_COLOR_5" value="533d42"/>
   </colors>
   <attributes>
+    <option name="ABSTRACT_CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="ANGLE_BRACKETS_RAINBOW_COLOR0" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ANGLE_BRACKETS_RAINBOW_COLOR1" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ANGLE_BRACKETS_RAINBOW_COLOR2" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ANGLE_BRACKETS_RAINBOW_COLOR3" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ANGLE_BRACKETS_RAINBOW_COLOR4" baseAttributes="DEFAULT_BRACKETS"/>
     <option name="ANNOTATION_ATTRIBUTE_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="ANNOTATION_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="APACHE_CONFIG.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="APACHE_CONFIG.IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="Abstract class name" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="Annotation" baseAttributes="DEFAULT_METADATA"/>
+    <option name="Anonymous class name" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="BAD_CHARACTER">
       <value>
         <option name="EFFECT_COLOR" value="ff757f"/>
         <option name="EFFECT_TYPE" value="2"/>
       </value>
     </option>
+    <option name="BASH.EXTERNAL_COMMAND" baseAttributes="DEFAULT_COMMA"/>
     <option name="BLINKING_HIGHLIGHTS_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="BLOCK_TERMINAL_BLACK">
       <value>
@@ -158,6 +170,7 @@
         <option name="BACKGROUND" value="ffd292"/>
       </value>
     </option>
+    <option name="BNF_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="BOOKMARKS_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="BREADCRUMBS_CURRENT">
       <value>
@@ -183,11 +196,53 @@
     </option>
     <option name="BREAKPOINT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="4d3345"/>
+        <option name="BACKGROUND" value="4e3445"/>
         <option name="ERROR_STRIPE_COLOR" value="ff757f"/>
       </value>
     </option>
+    <option name="BUILDOUT.KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="CLASS_REFERENCE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="COFFEESCRIPT.BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="COFFEESCRIPT.BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="COFFEESCRIPT.BOOLEAN">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+      </value>
+    </option>
+    <option name="COFFEESCRIPT.BRACE" baseAttributes="DEFAULT_BRACES"/>
+    <option name="COFFEESCRIPT.BRACKET" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="COFFEESCRIPT.CLASS_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="COFFEESCRIPT.COLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="COFFEESCRIPT.COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="COFFEESCRIPT.DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="COFFEESCRIPT.ESCAPE_SEQUENCE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="COFFEESCRIPT.FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="COFFEESCRIPT.FUNCTION_BINDING" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="COFFEESCRIPT.FUNCTION_NAME" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="COFFEESCRIPT.GLOBAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="COFFEESCRIPT.HEREDOC_CONTENT" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.HEREDOC_ID" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.HEREGEX_CONTENT" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.HEREGEX_ID" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="COFFEESCRIPT.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="COFFEESCRIPT.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="COFFEESCRIPT.LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="COFFEESCRIPT.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="COFFEESCRIPT.OBJECT_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="COFFEESCRIPT.OPERATIONS" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="COFFEESCRIPT.PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="COFFEESCRIPT.PARENTHESIS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="COFFEESCRIPT.PROTOTYPE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="COFFEESCRIPT.SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="COFFEESCRIPT.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.STRING_LITERAL" baseAttributes="DEFAULT_STRING"/>
+    <option name="COFFEESCRIPT.THIS">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
     <option name="CONSOLE_BLACK_BRIGHT_OUTPUT">
       <value>
         <option name="FOREGROUND" value="828ab8"/>
@@ -298,16 +353,27 @@
         <option name="FOREGROUND" value="ffc777"/>
       </value>
     </option>
+    <option name="CSS.CLASS_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="CSS.COLOR">
       <value>
         <option name="FOREGROUND" value="ff966c"/>
       </value>
     </option>
+    <option name="CSS.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="CSS.FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="CSS.IMPORTANT">
       <value>
         <option name="FOREGROUND" value="ff757f"/>
       </value>
     </option>
+    <option name="CSS.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="CSS.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="CSS.OPERATORS" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="CSS.PARENTHESES" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="CSS.PROPERTY_NAME" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="CSS.PROPERTY_VALUE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="CSS.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="CSS.TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="CSS.URL">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -320,13 +386,24 @@
         <option name="EFFECT_TYPE" value="1"/>
       </value>
     </option>
+    <option name="CUSTOM_INVALID_STRING_ESCAPE_ATTRIBUTES" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="CUSTOM_KEYWORD1_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="CUSTOM_KEYWORD2_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="CUSTOM_KEYWORD3_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="CUSTOM_KEYWORD4_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="CUSTOM_LINE_COMMENT_ATTRIBUTES" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="CUSTOM_MULTI_LINE_COMMENT_ATTRIBUTES" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="CUSTOM_NUMBER_ATTRIBUTES" baseAttributes="DEFAULT_NUMBER"/>
     <option name="CUSTOM_STRING_ATTRIBUTES" baseAttributes="DEFAULT_STRING"/>
     <option name="CUSTOM_VALID_STRING_ESCAPE_ATTRIBUTES" baseAttributes="DEFAULT_STRING"/>
     <option name="Class" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="Clojure Character" baseAttributes="DEFAULT_STRING"/>
+    <option name="Clojure Keyword" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="Clojure Line comment" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="Clojure Literal" baseAttributes="DEFAULT_STRING"/>
+    <option name="Clojure Numbers" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="Clojure Strings" baseAttributes="DEFAULT_STRING"/>
+    <option name="Closure braces" baseAttributes="DEFAULT_BRACES"/>
     <option name="DEFAULT_ATTRIBUTE">
       <value>
         <option name="FOREGROUND" value="c4a2ff"/>
@@ -545,28 +622,39 @@
     </option>
     <option name="DIFF_CONFLICT">
       <value>
-        <option name="BACKGROUND" value="523c43"/>
+        <option name="BACKGROUND" value="533d42"/>
         <option name="ERROR_STRIPE_COLOR" value="ff966c"/>
       </value>
     </option>
     <option name="DIFF_DELETED">
       <value>
-        <option name="BACKGROUND" value="453043"/>
-        <option name="ERROR_STRIPE_COLOR" value="ff757f"/>
+        <option name="BACKGROUND" value="3e2a3d"/>
+        <option name="ERROR_STRIPE_COLOR" value="ff5370"/>
       </value>
     </option>
     <option name="DIFF_INSERTED">
       <value>
-        <option name="BACKGROUND" value="3b4345"/>
+        <option name="BACKGROUND" value="2f343d"/>
         <option name="ERROR_STRIPE_COLOR" value="c3e88d"/>
       </value>
     </option>
     <option name="DIFF_MODIFIED">
       <value>
-        <option name="BACKGROUND" value="303957"/>
+        <option name="BACKGROUND" value="303a56"/>
         <option name="ERROR_STRIPE_COLOR" value="7cafff"/>
       </value>
     </option>
+    <option name="DJANGO_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="DJANGO_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="DJANGO_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="DJANGO_STRING_LITERAL" baseAttributes="DEFAULT_STRING"/>
+    <option name="DJANGO_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="DJANGO_TAG_START_END" baseAttributes="DEFAULT_TAG"/>
+    <option name="DOCKER_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="EL.BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="EL.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="EL.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="EL.STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="ERRORS_ATTRIBUTES">
       <value>
         <option name="ERROR_STRIPE_COLOR" value="ff757f"/>
@@ -578,14 +666,14 @@
     <option name="EVALUATED_EXPRESSION_EXECUTION_LINE_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="EXECUTIONPOINT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="384669"/>
+        <option name="BACKGROUND" value="384768"/>
         <option name="ERROR_STRIPE_COLOR" value="7cafff"/>
       </value>
     </option>
     <option name="FOLDED_TEXT_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
-        <option name="BACKGROUND" value="272a40"/>
+        <option name="BACKGROUND" value="1e2030"/>
       </value>
     </option>
     <option name="FOLLOWED_HYPERLINK_ATTRIBUTES">
@@ -595,10 +683,67 @@
         <option name="EFFECT_TYPE" value="1"/>
       </value>
     </option>
+    <option name="First symbol in list" baseAttributes="DEFAULT_PREDEFINED_SYMBOL"/>
+    <option name="GENERIC_SERVER_ERROR_OR_WARNING" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="GHERKIN_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="GHERKIN_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="GHERKIN_OUTLINE_PARAMETER_SUBSTITUTION" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="GHERKIN_PYSTRING" baseAttributes="DEFAULT_STRING"/>
     <option name="GHERKIN_REGEXP_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="GHERKIN_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="GO_BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="GO_BUILTIN_CONSTANT">
+      <value>
+        <option name="FOREGROUND" value="ff98a4"/>
+      </value>
+    </option>
+    <option name="GO_BUILTIN_FUNCTION_CALL">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="GO_BUILTIN_TYPE_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="ff966c"/>
+      </value>
+    </option>
+    <option name="GO_BUILTIN_VARIABLE">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="GO_COMMENT_REFERENCE" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="GO_EXPORTED_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="GO_EXPORTED_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="GO_FUNCTION_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="GO_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="GO_LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="GO_LOCAL_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="GO_LOCAL_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="GO_LOCAL_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="GO_METHOD_RECEIVER" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="GO_PACKAGE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="GO_PACKAGE_EXPORTED_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="GO_PACKAGE_LOCAL_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="GO_SHADOWING_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="GO_TYPE_REFERENCE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="GQL_INT_LITERAL" baseAttributes="DEFAULT_STRING"/>
+    <option name="GQL_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="GQL_STRING_LITERAL" baseAttributes="DEFAULT_STRING"/>
+    <option name="GRAMMAR_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="GRID_ERROR_VALUE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="GROOVY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="GString" baseAttributes="DEFAULT_STRING"/>
+    <option name="Groovy constructor call" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="Groovy parameter" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="Groovy reassigned parameter" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="HAML_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="HAML_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="HAML_PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="HAML_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="HAML_STRING_INTERPOLATED" baseAttributes="DEFAULT_STRING"/>
     <option name="HAML_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="HAML_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="HTML_ATTRIBUTE_NAME">
       <value>
         <option name="FOREGROUND" value="c4a2ff"/>
@@ -609,6 +754,7 @@
         <option name="FOREGROUND" value="c3e88d"/>
       </value>
     </option>
+    <option name="HTML_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="HTML_CUSTOM_TAG_NAME">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
@@ -629,6 +775,8 @@
         <option name="FOREGROUND" value="ff757f"/>
       </value>
     </option>
+    <option name="HTTP_REQUEST_PARAMETER_NAME" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="HTTP_REQUEST_PARAMETER_VALUE" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="HYPERLINK_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -638,10 +786,12 @@
     </option>
     <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="313c5b"/>
+        <option name="BACKGROUND" value="323d5a"/>
         <option name="ERROR_STRIPE_COLOR" value="7cafff"/>
       </value>
     </option>
+    <option name="IGNORE.BRACKET" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="IGNORE.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="IMPLICIT_ANONYMOUS_CLASS_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="INACTIVE_HYPERLINK_ATTRIBUTES">
       <value>
@@ -649,6 +799,7 @@
         <option name="EFFECT_TYPE" value="1"/>
       </value>
     </option>
+    <option name="INFORMATION_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="INFO_ATTRIBUTES">
       <value>
         <option name="ERROR_STRIPE_COLOR" value="828bb8"/>
@@ -659,7 +810,7 @@
     <option name="INLAY_DEFAULT">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
-        <option name="BACKGROUND" value="272a40"/>
+        <option name="BACKGROUND" value="1e2030"/>
       </value>
     </option>
     <option name="INLAY_TEXT_WITHOUT_BACKGROUND">
@@ -670,19 +821,19 @@
     <option name="INLINE_PARAMETER_HINT">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
-        <option name="BACKGROUND" value="272a40"/>
+        <option name="BACKGROUND" value="1e2030"/>
       </value>
     </option>
     <option name="INLINE_PARAMETER_HINT_CURRENT">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
-        <option name="BACKGROUND" value="272a40"/>
+        <option name="BACKGROUND" value="1e2030"/>
       </value>
     </option>
     <option name="INLINE_PARAMETER_HINT_HIGHLIGHTED">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
-        <option name="BACKGROUND" value="272a40"/>
+        <option name="BACKGROUND" value="1e2030"/>
       </value>
     </option>
     <option name="INLINE_SUGGESTION">
@@ -690,6 +841,54 @@
         <option name="FOREGROUND" value="828bb8"/>
       </value>
     </option>
+    <option name="INSTANCE_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="INTERFACE_NAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="IVAR" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="Instance field" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="Instance property reference ID" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="IntelliJComposableCallTextAttributes" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="JADE_FILTER_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="JAVA.PRIMITIVE">
+      <value>
+        <option name="FOREGROUND" value="c4a2ff"/>
+      </value>
+    </option>
+    <option name="JAVA.THIS_SUPER">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="JAVA_BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JAVA_BRACES" baseAttributes="DEFAULT_BRACES"/>
+    <option name="JAVA_BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="JAVA_COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="JAVA_DOC_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JAVA_DOC_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="JAVA_DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="JAVA_INVALID_STRING_ESCAPE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="JAVA_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="JAVA_LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JAVA_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="JAVA_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="JAVA_PARENTH" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="JAVA_SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="JAVA_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="JAVA_VALID_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="JS.ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="JS.BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JS.BRACES" baseAttributes="DEFAULT_BRACES"/>
+    <option name="JS.BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="JS.CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="JS.DECORATOR">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="JS.DOC_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JS.DOC_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="JS.DOC_TYPE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="JS.EXPORTED.CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="JS.EXPORTED.FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="JS.GLOBAL_FUNCTION">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -705,16 +904,60 @@
         <option name="FOREGROUND" value="7cafff"/>
       </value>
     </option>
+    <option name="JS.INSTANCE_MEMBER_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="JS.INTERFACE" baseAttributes="DEFAULT_INTERFACE_NAME"/>
     <option name="JS.JSX_CLIENT_COMPONENT">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
       </value>
     </option>
+    <option name="JS.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="JS.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JS.LOCAL_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="JS.LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="JS.MODULE_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="78dbff"/>
+      </value>
+    </option>
+    <option name="JS.MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="JS.NULL_UNDEFINED">
+      <value>
+        <option name="FOREGROUND" value="ff98a4"/>
+      </value>
+    </option>
+    <option name="JS.PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="JS.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
     <option name="JS.REGEXP">
       <value>
         <option name="FOREGROUND" value="b4f9f8"/>
       </value>
     </option>
+    <option name="JS.STATIC_MEMBER_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="JS.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="JS.THIS_SUPER">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="JS.VALID_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="JSON.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="JSON.PROPERTY_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="JSP_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="JSP_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="JSP_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="JSP_DIRECTIVE_NAME" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="KOTLIN_ANDROID_EXTENSIONS_PROPERTY_CALL" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_ANNOTATION" baseAttributes="DEFAULT_METADATA"/>
+    <option name="KOTLIN_ARROW" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="KOTLIN_BACKING_FIELD_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_CLOSURE_DEFAULT_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="KOTLIN_COLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="KOTLIN_CONTEXT_ARGUMENT" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="KOTLIN_DOUBLE_COLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="KOTLIN_DYNAMIC_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="KOTLIN_DYNAMIC_PROPERTY_CALL" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_FUNCTION_LITERAL_BRACES_AND_ARROW" baseAttributes="DEFAULT_STRING"/>
     <option name="KOTLIN_LABEL">
       <value>
         <option name="FOREGROUND" value="c8d3f5"/>
@@ -730,12 +973,20 @@
         <option name="FOREGROUND" value="fca7ea"/>
       </value>
     </option>
+    <option name="KOTLIN_PACKAGE_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="KOTLIN_PROPERTY_WITH_BACKING_FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="KOTLIN_RESOLVED_TO_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="KOTLIN_SMART_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="KOTLIN_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
     <option name="KOTLIN_TYPE_PARAMETER">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
       </value>
     </option>
+    <option name="KOTLIN_VARIABLE_AS_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="KOTLIN_VARIABLE_AS_FUNCTION_LIKE" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="Keyword" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LABEL" baseAttributes="DEFAULT_LABEL"/>
     <option name="LESS_VARIABLE">
       <value>
         <option name="FOREGROUND" value="c8d3f5"/>
@@ -747,6 +998,14 @@
         <option name="EFFECT_TYPE" value="0"/>
       </value>
     </option>
+    <option name="LOCALE.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="LOCALE.MSGCTXT_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LOCALE.MSGID_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LOCALE.MSGID_PLURAL_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LOCALE.MSGSTR_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LOCALE.MSGSTR_PLURAL_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="LOCALE.STRING_LITERAL" baseAttributes="DEFAULT_STRING"/>
+    <option name="LOCAL_VARIABLE_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="LOG_DEBUG_OUTPUT">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -777,6 +1036,8 @@
         <option name="FOREGROUND" value="ffc777"/>
       </value>
     </option>
+    <option name="MACRONAME" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="MACRO_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="MARKDOWN_AUTO_LINK">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -807,11 +1068,13 @@
         <option name="FOREGROUND" value="c3e88d"/>
       </value>
     </option>
+    <option name="MARKDOWN_CODE_SPAN_MARKER" baseAttributes="DEFAULT_STRING"/>
     <option name="MARKDOWN_IMAGE">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
       </value>
     </option>
+    <option name="MARKDOWN_LINK_LABEL" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKDOWN_LINK_TEXT">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
@@ -822,6 +1085,17 @@
         <option name="FOREGROUND" value="ff966c"/>
       </value>
     </option>
+    <option name="MARKDOWN_NAVIGATOR.ANCHOR" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.ANCHOR_ID" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_MARKER" baseAttributes="DEFAULT_TAG"/>
+    <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="MARKDOWN_NAVIGATOR.JEKYLL_TAG_PARAMETERS" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="MARKDOWN_NAVIGATOR.LINK_REF_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.LINK_REF_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.REFERENCE_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_REF_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
+    <option name="MARKDOWN_NAVIGATOR.WIKI_LINK_REF_ANCHOR_MARKER" baseAttributes="DEFAULT_LABEL"/>
     <option name="MARKED_FOR_REMOVAL_ATTRIBUTES">
       <value>
         <option name="EFFECT_COLOR" value="828bb8"/>
@@ -830,17 +1104,85 @@
     </option>
     <option name="MATCHED_BRACE_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="3c4d73"/>
+        <option name="BACKGROUND" value="3d4e72"/>
         <option name="FONT_TYPE" value="1"/>
       </value>
     </option>
     <option name="MATCHED_TAG_NAME" baseAttributes="DEFAULT_TAG"/>
+    <option name="MERMAID_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="MERMAID_DIAGRAM_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="MERMAID_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="MERMAID_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="MESSAGE_ARGUMENT" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="METHOD_CALL_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="METHOD_DECLARATION_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="NOT_TOP_FRAME_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="NOT_USED_ELEMENT_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="828bb8"/>
       </value>
     </option>
+    <option name="OC.BADCHARACTER" baseAttributes="DEFAULT_STRING"/>
+    <option name="OC.BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="OC.BRACES" baseAttributes="DEFAULT_BRACES"/>
+    <option name="OC.BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="OC.CLASS_REFERENCE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="OC.COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="OC.CPP_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="OC.DIRECTIVE" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="OC.DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="OC.EXTERN_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="OC.GENERIC_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="OC.GLOBAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="OC.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="OC.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="OC.LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="OC.MACRONAME" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="OC.MACRO_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="OC.MESSAGE_ARGUMENT" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="OC.METHOD_DECLARATION" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="OC.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="OC.OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="OC.OVERLOADED_OPERATOR" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="OC.PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="OC.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="OC.PROPERTY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="OC.PROTOCOL_REFERENCE" baseAttributes="DEFAULT_INTERFACE_NAME"/>
+    <option name="OC.SELFSUPERTHIS">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="OC.SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="OC.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="OC.STRUCT_FIELD" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="OC.STRUCT_LIKE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="OC.TEMPLATE_TYPE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="OC.TYPEDEF" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="PHP_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="PHP_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="PHP_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="PHP_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="PHP_DOC_COMMENT_ID" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="PHP_DOC_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="PHP_ESCAPE_SEQUENCE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="PHP_EXEC_COMMAND_ID" baseAttributes="DEFAULT_COMMA"/>
+    <option name="PHP_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="PHP_FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="PHP_HEREDOC_CONTENT" baseAttributes="DEFAULT_STRING"/>
+    <option name="PHP_HEREDOC_ID" baseAttributes="DEFAULT_STRING"/>
+    <option name="PHP_INSTANCE_FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="PHP_INSTANCE_METHOD" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="PHP_INTERFACE" baseAttributes="DEFAULT_INTERFACE_NAME"/>
+    <option name="PHP_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="PHP_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="PHP_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="PHP_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="PHP_STATIC_FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="PHP_STATIC_METHOD" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="PHP_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="PHP_TAG" baseAttributes="DEFAULT_TAG"/>
     <option name="PROPERTIES.INVALID_STRING_ESCAPE" baseAttributes="DEFAULT_STRING"/>
     <option name="PROPERTIES.KEY">
       <value>
@@ -852,7 +1194,73 @@
         <option name="FOREGROUND" value="78dbff"/>
       </value>
     </option>
+    <option name="PROPERTIES.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="PROPERTIES.VALID_STRING_ESCAPE" baseAttributes="DEFAULT_STRING"/>
+    <option name="PROTOCOL_REFERENCE" baseAttributes="DEFAULT_INTERFACE_NAME"/>
+    <option name="PROTOTEXT_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="PROTO_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="PUPPET_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="PUPPET_BLOCK_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="PUPPET_BRACES" baseAttributes="DEFAULT_BRACES"/>
+    <option name="PUPPET_BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="PUPPET_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="PUPPET_COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="PUPPET_DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="PUPPET_ESCAPE_SEQUENCE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="PUPPET_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="PUPPET_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="PUPPET_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="PUPPET_PARENTH" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="PUPPET_REGEX" baseAttributes="DEFAULT_STRING"/>
+    <option name="PUPPET_SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="PUPPET_SQ_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="PUPPET_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="PUPPET_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="PUPPET_VARIABLE_INTERPOLATION" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="PY.BRACES" baseAttributes="DEFAULT_BRACES"/>
+    <option name="PY.BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="PY.BUILTIN_NAME">
+      <value>
+        <option name="FOREGROUND" value="60bdff"/>
+      </value>
+    </option>
+    <option name="PY.CLASS_DEFINITION" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="PY.COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="PY.DECORATOR">
+      <value>
+        <option name="FOREGROUND" value="7cafff"/>
+      </value>
+    </option>
+    <option name="PY.DOC_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="PY.DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="PY.INVALID_STRING_ESCAPE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="PY.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="PY.KEYWORD_ARGUMENT" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="PY.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="PY.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="PY.OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="PY.PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="PY.PREDEFINED_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="PY.SELF_PARAMETER">
+      <value>
+        <option name="FOREGROUND" value="ff757f"/>
+      </value>
+    </option>
+    <option name="PY.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="PY.STRING.B" baseAttributes="DEFAULT_STRING"/>
+    <option name="PY.STRING.U" baseAttributes="DEFAULT_STRING"/>
+    <option name="PY.VALID_STRING_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="QL_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="QL_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="QL_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="RDOC_DIRECTIVE" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RDOC_EMAIL" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RDOC_HEADINGS" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RDOC_KEYWORD" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RDOC_URL" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="REASSIGNED_LOCAL_VARIABLE_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="REASSIGNED_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="REGEXP.BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="REGEXP.BRACES">
       <value>
         <option name="FOREGROUND" value="b4f9f8"/>
@@ -868,11 +1276,13 @@
         <option name="FOREGROUND" value="b4f9f8"/>
       </value>
     </option>
+    <option name="REGEXP.COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="REGEXP.ESC_CHARACTER">
       <value>
         <option name="FOREGROUND" value="b4f9f8"/>
       </value>
     </option>
+    <option name="REGEXP.INVALID_STRING_ESCAPE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
     <option name="REGEXP.META">
       <value>
         <option name="FOREGROUND" value="b4f9f8"/>
@@ -893,6 +1303,71 @@
         <option name="FOREGROUND" value="b4f9f8"/>
       </value>
     </option>
+    <option name="REST.FIELD" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="REST.LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RHTML_COMMENT_ID" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="ROUND_BRACKETS_RAINBOW_COLOR0" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ROUND_BRACKETS_RAINBOW_COLOR1" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ROUND_BRACKETS_RAINBOW_COLOR2" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ROUND_BRACKETS_RAINBOW_COLOR3" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="ROUND_BRACKETS_RAINBOW_COLOR4" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="RUBY_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="RUBY_BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="RUBY_COLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="RUBY_COMMA" baseAttributes="DEFAULT_COMMA"/>
+    <option name="RUBY_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="RUBY_CONSTANT" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="RUBY_CONSTANT_DECLARATION" baseAttributes="DEFAULT_CONSTANT"/>
+    <option name="RUBY_CVAR" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="RUBY_DOT" baseAttributes="DEFAULT_DOT"/>
+    <option name="RUBY_ESCAPE_SEQUENCE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
+    <option name="RUBY_EXPR_IN_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_GVAR" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="RUBY_HASH_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="RUBY_HEREDOC_CONTENT" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_HEREDOC_ID" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="RUBY_INTERPOLATED_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_INVALID_ESCAPE_SEQUENCE" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="RUBY_IVAR" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="RUBY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="RUBY_LOCAL_VAR_ID" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="RUBY_METHOD_NAME" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="RUBY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="RUBY_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="RUBY_PARAMDEF_CALL" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="RUBY_PARAMETER_ID" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="RUBY_REGEXP" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+    <option name="RUBY_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="RUBY_SYMBOL" baseAttributes="DEFAULT_PREDEFINED_SYMBOL"/>
+    <option name="RUNTIME_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="ReSharper.ASP_NET_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="ReSharper.ASP_NET_BLOCK_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="ReSharper.ASP_NET_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="ReSharper.ASP_NET_DIRECTIVE_NAME" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="ReSharper.ASP_NET_RAZOR_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="ReSharper.ASP_NET_RAZOR_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="ReSharper.ASP_NET_RAZOR_CODE_BLOCK" baseAttributes="DEFAULT_STRING"/>
+    <option name="ReSharper.ASP_NET_RAZOR_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="ReSharper.ASP_NET_RAZOR_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="ReSharper.ASP_NET_RUN_AT_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="ReSharper.BRACE_OUTLINE" baseAttributes="DEFAULT_BRACES"/>
+    <option name="ReSharper.CPP_DOXYGEN_COMMAND" baseAttributes="DEFAULT_COMMA"/>
+    <option name="ReSharper.CPP_ENUM_ENUMERATOR_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="ReSharper.CPP_PREPROCESSOR_MACRO_IDENTIFIER" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="ReSharper.CPP_STATIC_FIELD_IDENTIFIER" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="ReSharper.CPP_STATIC_MEMBER_FUNCTION_IDENTIFIER" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="ReSharper.DELEGATE_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="ReSharper.ENUM_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="ReSharper.EVENT_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="ReSharper.EXTENSION_METHOD_IDENTIFIER" baseAttributes="DEFAULT_INSTANCE_METHOD"/>
+    <option name="ReSharper.FORMAT_STRING_ITEM" baseAttributes="DEFAULT_STRING"/>
+    <option name="ReSharper.MUTABLE_LOCAL_VARIABLE_IDENTIFIER" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="ReSharper.NAMESPACE_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="ReSharper.STATIC_CLASS_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="ReSharper.STRUCT_IDENTIFIER" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="ReSharper.TYPE_PARAMETER_IDENTIFIER" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="SASS_ATTRIBUTE" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="SASS_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="SASS_CONSTANT">
@@ -905,11 +1380,19 @@
         <option name="FOREGROUND" value="c4a2ff"/>
       </value>
     </option>
+    <option name="SASS_FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="SASS_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="SASS_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="SASS_MIXIN">
       <value>
         <option name="FOREGROUND" value="7cafff"/>
       </value>
     </option>
+    <option name="SASS_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="SASS_PROPERTY_NAME" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="SASS_PROPERTY_VALUE" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="SASS_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="SASS_TAG_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="SASS_VARIABLE">
       <value>
         <option name="FOREGROUND" value="c8d3f5"/>
@@ -917,32 +1400,76 @@
     </option>
     <option name="SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="5f5149"/>
+        <option name="BACKGROUND" value="605248"/>
         <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
       </value>
     </option>
+    <option name="SLIM_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="SLIM_CLASS" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="SLIM_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="SLIM_DOCTYPE_KWD" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="SLIM_PARENTHS" baseAttributes="DEFAULT_PARENTHS"/>
+    <option name="SLIM_STRING_INTERPOLATED" baseAttributes="DEFAULT_STRING"/>
+    <option name="SLIM_TAG" baseAttributes="DEFAULT_TAG"/>
+    <option name="SLIM_TAG_ATTR_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="SLIM_TAG_START" baseAttributes="DEFAULT_TAG"/>
+    <option name="SMARTY_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="SMARTY_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="SMARTY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="SMARTY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="SMARTY_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="SMARTY_STRING" baseAttributes="DEFAULT_STRING"/>
     <option name="SPY-JS.FUNCTION_SCOPE" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+    <option name="SQL_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="SQL_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="SQL_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="SQL_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="SQL_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="SQUARE_BRACKETS_RAINBOW_COLOR0" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUARE_BRACKETS_RAINBOW_COLOR1" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUARE_BRACKETS_RAINBOW_COLOR2" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUARE_BRACKETS_RAINBOW_COLOR3" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUARE_BRACKETS_RAINBOW_COLOR4" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUIGGLY_BRACKETS_RAINBOW_COLOR0" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUIGGLY_BRACKETS_RAINBOW_COLOR1" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUIGGLY_BRACKETS_RAINBOW_COLOR2" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUIGGLY_BRACKETS_RAINBOW_COLOR3" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="SQUIGGLY_BRACKETS_RAINBOW_COLOR4" baseAttributes="DEFAULT_BRACKETS"/>
+    <option name="STATIC_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="STATIC_FINAL_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="STATIC_METHOD_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="SWIFT_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="SWIFT_MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="Scala Predefined types" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="Scala Type Alias" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="Scala Type parameter" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="Static field" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
     <option name="Static method access" baseAttributes="DEFAULT_STATIC_METHOD"/>
+    <option name="Static property reference ID" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="TAG_ATTR_KEY" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+    <option name="TAPESTRY_COMPONENT_PARAMATER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="TAPESTRY_COMPONENT_TAG" baseAttributes="DEFAULT_TAG"/>
     <option name="TEMPLATE_VARIABLE_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="fca7ea"/>
       </value>
     </option>
     <option name="TERMINAL_CLASS_NAME_LOG_REFERENCE" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="TERMINAL_COMMAND_TO_RUN_USING_IDE" baseAttributes="DEFAULT_COMMA"/>
     <option name="TEXT">
       <value>
         <option name="FOREGROUND" value="c8d3f5"/>
-        <option name="BACKGROUND" value="212337"/>
+        <option name="BACKGROUND" value="222436"/>
       </value>
     </option>
     <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="5f5149"/>
+        <option name="BACKGROUND" value="605248"/>
         <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
       </value>
     </option>
+    <option name="TEXT_STYLE_ERROR" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="TODO_ATTRIBUTES" baseAttributes="DEFAULT_ATTRIBUTE"/>
     <option name="TODO_DEFAULT_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
@@ -950,6 +1477,17 @@
         <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
       </value>
     </option>
+    <option name="TS.MODULE_NAME" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="TS.TYPE_GUARD" baseAttributes="DEFAULT_CLASS_NAME"/>
+    <option name="TS.TYPE_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    <option name="TWIG_BAD_CHARACTER" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="TWIG_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="TWIG_IDENTIFIER" baseAttributes="DEFAULT_IDENTIFIER"/>
+    <option name="TWIG_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="TWIG_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="TWIG_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+    <option name="TWIG_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="TYPEDEF" baseAttributes="DEFAULT_CLASS_NAME"/>
     <option name="TYPE_PARAMETER_NAME_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
@@ -966,7 +1504,10 @@
         <option name="BACKGROUND" value="6f4050"/>
       </value>
     </option>
+    <option name="Unresolved reference access" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE"/>
+    <option name="VELOCITY_DIRECTIVE" baseAttributes="DEFAULT_KEYWORD"/>
     <option name="VELOCITY_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="VELOCITY_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
     <option name="WARNING_ATTRIBUTES">
       <value>
         <option name="ERROR_STRIPE_COLOR" value="ffc777"/>
@@ -976,13 +1517,13 @@
     </option>
     <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="483b57"/>
+        <option name="BACKGROUND" value="493c56"/>
         <option name="ERROR_STRIPE_COLOR" value="fca7ea"/>
       </value>
     </option>
     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
       <value>
-        <option name="BACKGROUND" value="5f4346"/>
+        <option name="BACKGROUND" value="604445"/>
         <option name="ERROR_STRIPE_COLOR" value="ff966c"/>
       </value>
     </option>
@@ -996,6 +1537,8 @@
         <option name="FOREGROUND" value="c4a2ff"/>
       </value>
     </option>
+    <option name="XML_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_ATTRIBUTE"/>
+    <option name="XML_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
     <option name="XML_CUSTOM_TAG_NAME">
       <value>
         <option name="FOREGROUND" value="ffc777"/>
@@ -1028,6 +1571,16 @@
     </option>
     <option name="XPATH.FUNCTION" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
     <option name="XPATH.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    <option name="XPATH.NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+    <option name="XPATH.STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="XPATH.XPATH_NAME" baseAttributes="DEFAULT_IDENTIFIER"/>
     <option name="XPATH.XPATH_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    <option name="YAML_ANCHOR" baseAttributes="DEFAULT_LABEL"/>
+    <option name="YAML_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+    <option name="YAML_SCALAR_DSTRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="YAML_SCALAR_KEY" baseAttributes="DEFAULT_STRING"/>
+    <option name="YAML_SCALAR_LIST" baseAttributes="DEFAULT_STRING"/>
+    <option name="YAML_SCALAR_STRING" baseAttributes="DEFAULT_STRING"/>
+    <option name="YAML_SCALAR_VALUE" baseAttributes="DEFAULT_STRING"/>
   </attributes>
 </scheme>
