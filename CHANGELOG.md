@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.17
+
+- The interface colors now apply on IDEs 2025.3 and 2026.1, not only the editor.
+- Slightly taller rows in the project tree and lists.
+
 ## 1.16
 
 - Git blame annotations are easier to read.
