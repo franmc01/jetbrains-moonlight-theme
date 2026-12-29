@@ -24,6 +24,8 @@
     <p>🌙 Happy coding,<br>Francisco</p>
     ]]></description>
 
+    <idea-version since-build="253"/>
+
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">

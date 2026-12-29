@@ -43,8 +43,8 @@
     <option name="GUTTER_BACKGROUND" value="212337" />
     <option name="INDENT_GUIDE" value="2e303e" />
     <option name="INFORMATION_HINT" value="232530" />
-    <option name="LINE_NUMBERS_COLOR" value="373d48" />
-    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="616c7f" />
+    <option name="LINE_NUMBERS_COLOR" value="636da6" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="a9b8e8" />
     <option name="LOOKUP_COLOR" value="2e303e" />
     <option name="METHOD_SEPARATORS_COLOR" value="" />
     <option name="MODIFIED_LINES_COLOR" value="3d5f80" />
@@ -54,7 +54,7 @@
     <option name="RIGHT_MARGIN_COLOR" value="2e303e80" />
     <option name="SELECTED_INDENT_GUIDE" value="d5d8da2a" />
     <option name="SELECTED_TEARLINE_COLOR" value="4d515f" />
-    <option name="SELECTION_BACKGROUND" value="474747" />
+    <option name="SELECTION_BACKGROUND" value="3a4066" />
     <option name="SEPARATOR_ABOVE_COLOR" value="232530" />
     <option name="SEPARATOR_BELOW_COLOR" value="232530" />
     <option name="ScrollBar.Mac.Transparent.hoverThumbBorderColor" value="6c6f931a" />
@@ -482,7 +482,7 @@
     </option>
     <option name="DEFAULT_DOC_COMMENT">
       <value>
-        <option name="FOREGROUND" value="475f76" />
+        <option name="FOREGROUND" value="7e8eda" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG">
@@ -574,7 +574,7 @@
     </option>
     <option name="DEFAULT_LINE_COMMENT">
       <value>
-        <option name="FOREGROUND" value="475f76" />
+        <option name="FOREGROUND" value="7e8eda" />
       </value>
     </option>
     <option name="DEFAULT_LOCAL_VARIABLE">

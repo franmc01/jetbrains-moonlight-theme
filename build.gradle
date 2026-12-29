@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.github.franciscode'
-version = '1.13'
+version = '1.14'
 
 repositories {
     mavenCentral()
@@ -18,33 +18,19 @@ dependencies {
 intellij {
     version = '2026.1.1'
     pluginName = 'moonlight-theme'
+    updateSinceUntilBuild = false
 }
 
 patchPluginXml {
-    sinceBuild = '241'
-    untilBuild = '261.*'
     changeNotes = """
-<h1>🌙 Moonlight JetBrains Theme – Version 1.13</h1>
-
-<p><strong>📅 Release Date:</strong> May 1, 2026</p>
-
-<h2>🛠️ Improvements & Fixes</h2>
+<h2>1.14</h2>
 <ul>
-  <li>🎨 Fine-tuned color palette for better balance and harmony across the IDE.</li>
-  <li>📂 Improved spacing in the project tree for enhanced readability.</li>
-  <li>🪟 Polished panel backgrounds and UI contrast issues.</li>
-  <li>🖌️ Adjusted to better reflect the original Moonlight VS Code aesthetic.</li>
+  <li>Islands UI support (IntelliJ 2025.3 and newer).</li>
+  <li>Easier to read comments, line numbers and secondary text.</li>
+  <li>Editor selection color now matches the palette.</li>
+  <li>No upper IDE version limit.</li>
 </ul>
-
-<h2>🚀 Try My New Theme!</h2>
-<p>If you're enjoying Moonlight, don't miss my latest creation: <strong><a href="https://plugins.jetbrains.com/plugin/28084-vitesse-dark-theme" target="_blank">Vitesse Dark Theme</a></strong>. Inspired by the legendary Vitesse palette from Anthony Fu, it's sleek, fast, and beautifully high-contrast. Ideal for those who code with flair.</p>
-
-<h2>💬 From Me to You</h2>
-<p>As always, your support and feedback fuel this project. Visit <a href="https://github.com/franmc01" target="_blank">my GitHub</a> to share ideas, contribute, or leave a kind review.</p>
-
-<p>Thank you for coding under the Moonlight 🌙<br>
-– Francisco Marin</p>
-    """
+"""
     description = """
 <p><strong>Moonlight Dark Theme</strong> is a carefully crafted dark theme for JetBrains IDEs, based on the popular VS Code Moonlight palette. Perfect for developers who appreciate color harmony, focus, and style.</p>
 <ul>
@@ -52,7 +38,7 @@ patchPluginXml {
   <li>📁 Readable project view spacing</li>
   <li>🎯 Polished editor, tabs, and panels</li>
 </ul>
-<p>✅ Now fully compatible with IntelliJ IDEA 2026.1.1+</p>
+<p>✅ Now fully compatible with IntelliJ IDEA 2025.3+</p>
 """
 }
 

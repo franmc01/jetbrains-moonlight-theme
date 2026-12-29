@@ -1,6 +1,7 @@
 {
   "name": "Moonlight Dark Theme",
   "dark": true,
+  "parentTheme": "Islands Dark",
   "author": "francisco-marin",
   "editorScheme": "/moonlight-theme.xml",
 
@@ -11,15 +12,15 @@
     "foregroundMain": "#a9b8e8",
     "foregroundDim1": "#828bb880",
     "foregroundDim2": "#828bb8cc",
-    "foregroundInfo": "#5c6370",
+    "foregroundInfo": "#8b93b8",
     "foregroundAlt1": "#7af8ca",
     "foregroundAlt2": "#78dbff",
     "foregroundAlt3": "#7cafff",
     "foregroundAlt4": "#ffc777",
 
-    "background1": "#1e2030",
-    "background2": "#1e2030",
-    "backgroundAlt": "#1e2030",
+    "background1": "#212337",
+    "background2": "#212337",
+    "backgroundAlt": "#212337",
 
     "shadow": "#16161c",
     "accent": "#2e303e",
@@ -63,7 +64,6 @@
 
   "ui": {
     "*": {
-      "arc": "7",
       "foreground": "foregroundBright1",
       "background": "background1",
       "infoForeground": "foregroundInfo",
@@ -77,6 +77,15 @@
       "separatorColor": "separatorColor"
     },
 
+    "Islands": 1,
+    "Island.borderColor": "background1",
+    "MainWindow.background": "#313552",
+    "MainToolbar.background": "#313552",
+    "StatusBar.background": "#313552",
+
+    "Button.arc": 7,
+    "Component.arc": 7,
+
     "Tree.rowHeight": 26,
     "Tree.foreground": "foregroundBright1",
     "Tree.background": "backgroundAlt",
@@ -84,37 +93,37 @@
     "Tree.selectionForeground": "foregroundBright1",
     "MenuBar.highlight": "foregroundBright1",
     "Slider.highlight": "foregroundBright1",
-    "CheckBox.disabledText": "#436970",
-    "CheckBox.select": "#436970",
-    "CheckBoxMenuItem.disabledForeground": "#436970",
-    "CheckBoxMenuItem.acceleratorForeground": "#43464C",
-    "ComboBox.disabledForeground": "#48727A",
-    "DragAndDrop.areaForeground": "#48727A",
-    "EditorPane.inactiveForeground": "#4c7880",
-    "Label.selectedForeground": "#4c7880",
-    "Menu.acceleratorSelectionForeground": "#43464C",
-    "Menu.disabledForeground": "#436970",
-    "MenuItem.acceleratorForeground": "#4c7880",
-    "OptionPane.messageForeground": "#4c7880",
+    "CheckBox.disabledText": "#6c739c",
+    "CheckBox.select": "#6c739c",
+    "CheckBoxMenuItem.disabledForeground": "#6c739c",
+    "CheckBoxMenuItem.acceleratorForeground": "#828bb8",
+    "ComboBox.disabledForeground": "#6c739c",
+    "DragAndDrop.areaForeground": "#6c739c",
+    "EditorPane.inactiveForeground": "#8b93b8",
+    "Label.selectedForeground": "#8b93b8",
+    "Menu.acceleratorSelectionForeground": "#828bb8",
+    "Menu.disabledForeground": "#6c739c",
+    "MenuItem.acceleratorForeground": "#8b93b8",
+    "OptionPane.messageForeground": "#8b93b8",
     "PopupMenu.translucentBackground": "#50535B",
-    "RadioButton.disabledText": "#436970",
-    "RadioButtonMenuItem.acceleratorSelectionForeground": "#43464C",
-    "RadioButtonMenuItem.disabledForeground": "#436970",
-    "Slider.tickColor": "#4c7880",
+    "RadioButton.disabledText": "#6c739c",
+    "RadioButtonMenuItem.acceleratorSelectionForeground": "#828bb8",
+    "RadioButtonMenuItem.disabledForeground": "#6c739c",
+    "Slider.tickColor": "#8b93b8",
     "SplitPane.highlight": "#50535B ",
     "SplitPaneDivider.draggingColor": "#3E4047",
-    "TabbedPane.disabledForeground": "#35545A",
-    "TabbedPane.disabledUnderlineColor": "#395A60",
+    "TabbedPane.disabledForeground": "#6c739c",
+    "TabbedPane.disabledUnderlineColor": "#444a73",
     "TextField.highlight": "foregroundBright1",
-    "textText": "#4c7880",
-    "TitledBorder.titleColor": "#4c7880",
-    "ToggleButton.disabledText": "#436970",
-    "ToolTip.shortcutForeground": "#436970",
+    "textText": "#8b93b8",
+    "TitledBorder.titleColor": "#8b93b8",
+    "ToggleButton.disabledText": "#6c739c",
+    "ToolTip.shortcutForeground": "#6c739c",
     "ToolWindow.HeaderTab.selectedInactiveBackground": "#292E46",
     "ToolWindow.Button.selectedForeground": "foregroundBright1",
     "window": "#50535B",
     "windowBorder": "#BFC7D7",
-    "windowText": "#43464C",
+    "windowText": "#828bb8",
 
     "ActionButton.hoverBackground": "hoverBackground",
     "ActionButton.hoverBorderColor": "hoverBackground",
@@ -443,4 +452,4 @@
       "Checkbox.Focus.Thin.Default.Dark": "#6c6f931a"
     }
   }
-}
+}
