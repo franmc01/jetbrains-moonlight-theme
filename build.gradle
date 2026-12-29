@@ -25,8 +25,9 @@ patchPluginXml {
     changeNotes = """
 <h2>1.14</h2>
 <ul>
-  <li>Islands UI support (IntelliJ 2025.3 and newer).</li>
+  <li>Rebuilt on Islands UI (IntelliJ 2025.3 and newer): menus, popups, tabs and tool windows now share the Moonlight palette.</li>
   <li>Easier to read comments, line numbers and secondary text.</li>
+  <li>The color scheme no longer overrides your console font.</li>
   <li>Editor selection color now matches the palette.</li>
   <li>No upper IDE version limit.</li>
 </ul>
