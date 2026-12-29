@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>org.franciscode.moonlight-jetbrains-theme</id>
     <name>Moonlight Dark Theme</name>
-    <version>1.16</version>
+    <version>1.17</version>
     <vendor email="francmarinc@gmail.com" url="https://github.com/franmc01">franmc01 - Francisco Marín</vendor>
     <idea-version since-build="253"/>
     <depends>com.intellij.modules.platform</depends>
@@ -22,11 +22,10 @@
     ]]></description>
 
     <change-notes><![CDATA[
-        <h3>1.16</h3>
+        <h3>1.17</h3>
         <ul>
-            <li>Git blame annotations are easier to read</li>
-            <li>Generic type parameters use the type color in TypeScript, Objective-C and C#</li>
-            <li>The memory indicator matches the theme palette</li>
+            <li>The interface colors now apply on IDEs 2025.3 and 2026.1, not only the editor</li>
+            <li>Slightly taller rows in the project tree and lists</li>
         </ul>
     ]]></change-notes>
 
