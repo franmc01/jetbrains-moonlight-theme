@@ -1,0 +1,50 @@
+name: Publish to JetBrains Marketplace
+
+# Publishes every new plugin.xml version that reaches main.
+# Requires the PUBLISH_TOKEN repository secret.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: version
+        run: |
+          VERSION=$(sed -n 's:.*<version>\(.*\)</version>.*:\1:p' src/main/resources/META-INF/plugin.xml)
+          test -n "$VERSION"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --tags origin "refs/tags/v$VERSION" >/dev/null; then
+            echo "v$VERSION is already released; nothing to publish."
+          else
+            echo "release=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.version.outputs.release
+        run: python3 build.py
+      - if: steps.version.outputs.release
+        env:
+          PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
+        run: |
+          if [ -z "$PUBLISH_TOKEN" ]; then
+            echo "::error::Add the PUBLISH_TOKEN repository secret to publish."
+            exit 1
+          fi
+          curl --fail-with-body \
+            --header "Authorization: Bearer $PUBLISH_TOKEN" \
+            --form pluginId=18943 \
+            --form file=@"$(ls dist/*.jar)" \
+            https://plugins.jetbrains.com/api/updates/upload
+      - if: steps.version.outputs.release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: gh release create "v$VERSION" dist/*.jar --title "v$VERSION" --generate-notes --target "$GITHUB_SHA"
