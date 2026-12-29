@@ -1,0 +1,24 @@
+name: Publish to JetBrains Marketplace
+
+# Manual on purpose. Requires the PUBLISH_TOKEN repository secret.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - env:
+          PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
+        run: >
+          curl --fail-with-body
+          --header "Authorization: Bearer $PUBLISH_TOKEN"
+          --form pluginId=18943
+          --form file=@"$(ls dist/*.jar)"
+          https://plugins.jetbrains.com/api/updates/upload

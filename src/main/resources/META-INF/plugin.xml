@@ -1,36 +1,34 @@
 <idea-plugin>
     <id>org.franciscode.moonlight-jetbrains-theme</id>
     <name>Moonlight Dark Theme</name>
+    <version>1.14</version>
     <vendor email="francmarinc@gmail.com" url="https://github.com/franmc01">franmc01 - Francisco Marín</vendor>
+    <idea-version since-build="253"/>
+    <depends>com.intellij.modules.platform</depends>
 
     <description><![CDATA[
-    <p><strong>Moonlight Dark Theme</strong> is a warm and elegant dark theme designed to reduce eye strain and elevate your coding experience during those deep-focus sessions.</p>
-
-    <p>🎨 <b>Inspired by:</b> the gorgeous <a href="https://marketplace.visualstudio.com/items?itemName=atomiks.moonlight" target="_blank">Moonlight Theme</a> for VS Code by Atomiks. Carefully adapted for JetBrains IDEs with love, precision, and some original tweaks.</p>
-
-    <p>✨ <b>What's new in v1.11:</b> Colors are better tuned, tree spacing is more comfortable, panels are cleaner, and everything feels a bit more... Moonlit.</p>
-
-    <p>🌌 <i>Bonus!</i> If you enjoy this theme, check out my latest creation: <a href="https://plugins.jetbrains.com/plugin/28084-vitesse-dark-theme" target="_blank"><b>Vitesse Dark Theme</b></a> — a high-contrast, futuristic look inspired by Anthony Fu's Vitesse palette, now reimagined for JetBrains IDEs.</p>
-
-    <br/>
-
-    <b>Installation:</b>
-    <ol>
-        <li>Go to <b>Settings | Plugins</b>, search for <i>Moonlight Dark Theme</i> and install it.</li>
-        <li>Restart your IDE.</li>
-        <li>Go to <b>Settings | Appearance & Behavior | Appearance</b> and select <b>Moonlight Dark Theme</b> from the theme dropdown.</li>
-    </ol>
-
-    <p>🌙 Happy coding,<br>Francisco</p>
+        <p>A dark theme for JetBrains IDEs with a deep blue background and soft, saturated accents.</p>
+        <ul>
+            <li>Purple keywords, blue functions, green strings</li>
+            <li>Interface and editor share one palette</li>
+            <li>Terminal, diff, search and version control colors included</li>
+        </ul>
+        <p>Based on <a href="https://github.com/atomiks/moonlight-vscode-theme">Moonlight</a> for VS Code by atomiks.</p>
+        <p>Also try <a href="https://plugins.jetbrains.com/plugin/28084">Vitesse Dark</a>.</p>
+        <p><a href="https://github.com/franmc01/jetbrains-moonlight-theme">Source code and issues</a></p>
     ]]></description>
 
-    <idea-version since-build="253"/>
-
-    <depends>com.intellij.modules.platform</depends>
+    <change-notes><![CDATA[
+        <h3>1.14</h3>
+        <ul>
+            <li>Rebuilt on the Islands UI: menus, popups, tabs and tool windows share the Moonlight palette</li>
+            <li>Editor color scheme rewritten from the original Moonlight palette</li>
+            <li>The theme no longer overrides your console font</li>
+            <li>Requires IDE 2025.3 or newer, with no upper version limit</li>
+        </ul>
+    ]]></change-notes>
 
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="francisco-moonlight-theme" path="/moonlight-theme.theme.json"/>
     </extensions>
-
-    <actions />
 </idea-plugin>
