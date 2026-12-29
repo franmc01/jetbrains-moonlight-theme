@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.19
+
+- Stronger contrast for git changes, diff, blame, log, selection and guides.
+
 ## 1.18
 
 - Tool window headers and the editor tab bar follow the theme colors.
