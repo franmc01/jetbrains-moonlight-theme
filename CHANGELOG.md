@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.20
+
+- Better contrast on list and review tags.
+
 ## 1.19
 
 - Stronger contrast for git changes, diff, blame, log, selection and guides.
